@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://omsdeshmukh.github.io/"><img src="https://img.shields.io/badge/Website-omsdeshmukh.github.io-222?style=flat-square" alt="Website"></a>
+  <a href="https://omdeshmukh.is-a.dev"><img src="https://img.shields.io/badge/Website-omdeshmukh.is--a.dev-222?style=flat-square" alt="Website"></a>
   <a href="https://linkedin.com/in/OmSuhasDeshmukh"><img src="https://img.shields.io/badge/LinkedIn-Om%20Deshmukh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
