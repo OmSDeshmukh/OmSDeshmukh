@@ -1,7 +1,7 @@
 <a href="https://omdeshmukh.is-a.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Om Deshmukh, software engineer: backend systems and AI agent pipelines. Animation of BadScan, where a hidden trigger makes a vision model read an image in the wrong order and predict wrongly.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/showreel-dark.svg">
+    <img src="assets/showreel-light.svg" width="100%" alt="Om Deshmukh, software engineer: backend systems and AI agent pipelines. Short animations of six projects: BadScan, AI-VRF, a rate limiter, Sessions Board, AI Zap and YourExpense.">
   </picture>
 </a>
 
