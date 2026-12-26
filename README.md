@@ -13,7 +13,17 @@ Software engineer at HummingWave, Bangalore · CS from IIT Dharwad
 
 Building Relay, a notification service in Spring Boot 3 for email, SMS and push.
 
-## Selected work
+## At work
+
+Client projects, so the code is private. Each name opens the story.
+
+| Project | What it does | Result |
+|---|---|---|
+| [IoT platform backend](https://omdeshmukh.is-a.dev/built/iot-platform) | Collects live data from devices, and bills without charging anyone twice. | Health check: 2.4 s → 2 ms |
+| [AI-VRF](https://omdeshmukh.is-a.dev/built/ai-vrf) | AI agents fixing dependency vulnerabilities, with a person approving every change. | Time per repo: 90–100 → 50–60 min |
+| [Field-service CRM](https://omdeshmukh.is-a.dev/built/crm) | Makes the slowest screens of a live CRM fast, and turns emails into tickets with an LLM. | Main lists: 40 s → 1–2 s |
+
+## Research and own projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -25,4 +35,4 @@ Building Relay, a notification service in Spring Boot 3 for email, SMS and push.
 
 ## Stack
 
-Java, Spring Boot, PostgreSQL, Docker, Python, PyTorch, TypeScript, Swift, C.
+Java, Spring Boot, PostgreSQL, Redis, Kafka, Docker, Python, PyTorch, TypeScript, Swift, C.
